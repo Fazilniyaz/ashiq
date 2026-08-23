@@ -1,0 +1,6 @@
+{
+  "name": "Total FMC",
+  "description": "Professional cleaning and facility management services for high-end commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
